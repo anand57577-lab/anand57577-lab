@@ -1,35 +1,43 @@
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                         HEADER                                  -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
+<!-- ============================================================= -->
+<!--                    ANIMATED PROFILE HEADER                     -->
+<!-- ============================================================= -->
 
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,50:25205B,100:5141A5&height=210&section=header&text=S%20Anand&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20ML%20Enthusiast%20%7C%20Full-Stack%20Developer&descSize=17&descAlignY=58&descColor=C4B5FD" width="100%" alt="Animated Header"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Exploring+AI+%26+Machine+Learning;Developing+Full-Stack+Solutions;Turning+Ideas+Into+Real-World+Projects" alt="Animated Introduction"/>
+
+<br/><br/>
+
+<!-- SOCIAL LINKS - SPACED AND COLOR MATCHED -->
+
 <a href="https://github.com/anand57577-lab">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
 </a>
-&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/anand57">
-  <img src="https://img.shields.io/badge/LinkedIn-25213B?style=for-the-badge&logo=linkedin&logoColor=A5B4FC" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LINKEDIN-25213B?style=for-the-badge&logo=linkedin&logoColor=A78BFA" alt="LinkedIn"/>
 </a>
-&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://sanandportfolio.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-5141A5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-5141A5?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=anand57577-lab&label=PROFILE+VIEWS&color=5141A5&style=flat-square" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=anand57577-lab&label=PROFILE+VIEWS&color=5141A5&style=flat-square" alt="Profile Views"/>
 
 </div>
 
-
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
 <!--                         ABOUT ME                               -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
 
 ## 👨‍💻 About Me
 
@@ -48,47 +56,47 @@ I'm passionate about building intelligent applications, developing full-stack so
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
 <!--                         TECH STACK                             -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
 
 ## 🛠️ Tech Stack & Tools
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,js,ts" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,c,js,ts" alt="Programming Languages"/>
 </p>
 
 ### Frontend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" alt="Frontend Technologies"/>
 </p>
 
 ### Backend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Backend Technologies"/>
 </p>
 
 ### Databases & Cloud
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,vercel,render" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,vercel,render" alt="Databases and Cloud"/>
 </p>
 
 ### Development Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Development Tools"/>
 </p>
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
 <!--                       FEATURED PROJECTS                        -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
 
 ## 🚀 Featured Projects
 
@@ -96,23 +104,7 @@ A collection of projects exploring AI, machine learning, and full-stack developm
 
 <table>
 <tr>
-<td width="50%">
-
-### 🎥 Meetly
-
-**Real-Time Communication Platform**
-
-A web-based communication application focused on meetings and real-time collaboration.
-
-- React + TypeScript
-- Node.js + Express
-- PostgreSQL + Prisma
-- WebRTC + Socket.IO
-
-[View Repository](https://github.com/anand57577-lab/CodeAlpha_Real-Time-Communication-App)
-
-</td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🌐 Aura
 
@@ -120,34 +112,53 @@ A web-based communication application focused on meetings and real-time collabor
 
 A full-stack social networking application with authentication and social interaction features.
 
+**Tech Stack**
 - React
 - Node.js + Express
 - PostgreSQL + Prisma
 - JWT Authentication
 
-[View Repository](https://github.com/anand57577-lab/Social-Media-Platform)
+<a href="https://github.com/anand57577-lab/Aura-Social-Media-Platform">View Repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎥 Meetly
+
+**Real-Time Communication Platform**
+
+A web-based communication application focused on meetings and real-time collaboration.
+
+**Tech Stack**
+- React + TypeScript
+- Node.js + Express
+- PostgreSQL + Prisma
+- WebRTC + Socket.IO
+
+<a href="https://github.com/anand57577-lab/Meetly_Real-Time-Communication-App">View Repository →</a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🤖 SmartHire
 
 **AI-Powered Career Assistance**
 
-An AI/ML internship project focused on resume analysis and career recommendations.
+A resume-based career assistance system developed during an AI/ML internship.
 
+**Key Features**
 - Job Classification
 - Job Recommendation
 - Skill Gap Analysis
 - Machine Learning
 
-[View Repository](https://github.com/anand57577-lab/SMARTHIRE_Project)
+<a href="https://github.com/anand57577-lab/SMARTHIRE_Project">View Repository →</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 💼 Personal Portfolio
 
@@ -155,17 +166,18 @@ An AI/ML internship project focused on resume analysis and career recommendation
 
 A personal portfolio showcasing development projects, technical skills, and professional experience.
 
+**Tech Stack**
 - React
 - Modern UI Development
 - Responsive Design
 
-[View Repository](https://github.com/anand57577-lab/my_portfolio_website)
+<a href="https://github.com/anand57577-lab/my_portfolio_website">View Repository →</a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🛡️ Brand Governance System
 
@@ -173,13 +185,16 @@ A personal portfolio showcasing development projects, technical skills, and prof
 
 An internship project focused on identifying potentially misleading advertisements against brand policies.
 
+**Tech Stack**
 - Python Full Stack
 - PostgreSQL
 - Gemini LLM
 - System Prompts
 
+<a href="https://github.com/anand57577-lab/codex_verrityAI.git">View Repository →</a>
+
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🧠 CNN Mini Projects
 
@@ -187,11 +202,12 @@ An internship project focused on identifying potentially misleading advertisemen
 
 Practical machine learning projects exploring image classification using convolutional neural networks.
 
+**Projects**
 - Animal Face Recognition
 - Waste Material Classification
 - CNN Fundamentals
 
-[Explore Repositories](https://github.com/anand57577-lab?tab=repositories)
+<a href="https://github.com/anand57577-lab?tab=repositories">Explore Repositories →</a>
 
 </td>
 </tr>
@@ -199,9 +215,9 @@ Practical machine learning projects exploring image classification using convolu
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
 <!--                    EXPERIENCE & ACHIEVEMENTS                   -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
 
 ## 🏆 Experience & Achievements
 
@@ -211,9 +227,9 @@ Practical machine learning projects exploring image classification using convolu
 
 - Completed a two-month remote internship.
 - Worked on SmartHire, a resume-based career assistance system.
-- Explored machine learning algorithms, preprocessing, model training and evaluation.
+- Explored machine learning algorithms, data preprocessing, model training and evaluation.
 
-**ApnoAI — AI Internship**
+**ApnoAI — AI Intern**
 
 - Worked on an AI-powered Brand Governance System.
 - Explored Python full-stack development and PostgreSQL.
@@ -236,57 +252,57 @@ Practical machine learning projects exploring image classification using convolu
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
 <!--                       GITHUB STATISTICS                        -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anand57577-lab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=7AA2F7&text_color=C9D1D9&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anand57577-lab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=818CF8&text_color=C9D1D9&rank_icon=github" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anand57577-lab&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&text_color=C9D1D9&langs_count=8" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anand57577-lab&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=anand57577-lab&theme=tokyonight&hide_border=true&background=0D1117&ring=9B8CFF&fire=7AA2F7&currStreakLabel=9B8CFF" />
+<img width="70%" src="https://streak-stats.demolab.com?user=anand57577-lab&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=818CF8&currStreakLabel=A78BFA" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
 <!--                     CONTRIBUTION GRAPH                         -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
 
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anand57577-lab&bg_color=0D1117&color=9B8CFF&line=7AA2F7&point=FFFFFF&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=anand57577-lab&bg_color=0D1117&color=A78BFA&line=818CF8&point=FFFFFF&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph" width="100%" alt="Contribution Graph"/>
 
 </div>
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                       ACHIEVEMENTS                              -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
+<!--                       GITHUB TROPHIES                          -->
+<!-- ============================================================= -->
 
 ## 🏅 GitHub Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=anand57577-lab&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=anand57577-lab&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub Trophies"/>
 
 </div>
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
 <!--                         CONNECT                                -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ============================================================= -->
 
 ## 🤝 Let's Connect
 
@@ -295,19 +311,27 @@ I'm always interested in connecting with developers, learning new technologies, 
 <div align="center">
 
 <a href="https://github.com/anand57577-lab">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
 </a>
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/anand57">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-25213B?style=for-the-badge&logo=linkedin&logoColor=A78BFA" alt="LinkedIn"/>
 </a>
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-5141A5?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/>
 </a>
 
 <br/><br/>
 
 **Thanks for visiting my profile!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B4BDB,50:25205B,100:090B1A&height=120&section=footer" width="100%"/>
+<sub>Building • Learning • Innovating</sub>
+
+<br/><br/>
+
+<!-- ANIMATED FOOTER -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5141A5,50:25205B,100:090B1A&height=130&section=footer&animation=fadeIn" width="100%" alt="Animated Footer"/>
 
 </div>
