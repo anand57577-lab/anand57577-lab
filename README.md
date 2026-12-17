@@ -16,10 +16,10 @@
 <a href="https://github.com/anand57577-lab">
 <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/anand57">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://sanandportfolio.netlify.app/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
@@ -100,22 +100,6 @@ A collection of projects exploring AI, machine learning, and full-stack developm
 <tr>
 <td width="50%">
 
-### 🎥 Meetly
-
-**Real-Time Communication Platform**
-
-A web-based communication application focused on meetings and real-time collaboration.
-
-- React + TypeScript
-- Node.js + Express
-- PostgreSQL + Prisma
-- WebRTC + Socket.IO
-
-[View Repository](https://github.com/anand57577-lab/CodeAlpha_Real-Time-Communication-App)
-
-</td>
-<td width="50%">
-
 ### 🌐 Aura
 
 **Social Media Platform**
@@ -127,12 +111,30 @@ A full-stack social networking application with authentication and social intera
 - PostgreSQL + Prisma
 - JWT Authentication
 
-[View Repository](https://github.com/anand57577-lab/Social-Media-Platform)
+[View Repository](https://github.com/anand57577-lab/Aura-Social-Media-Platform)
 
 </td>
 </tr>
 
 <tr>
+<td width="50%">
+
+
+
+### 🎥 Meetly
+
+**Real-Time Communication Platform**
+
+A web-based communication application focused on meetings and real-time collaboration.
+
+- React + TypeScript
+- Node.js + Express
+- PostgreSQL + Prisma
+- WebRTC + Socket.IO
+
+[View Repository](https://github.com/anand57577-lab/Meetly_Real-Time-Communication-App)
+
+</td>
 <td width="50%">
 
 ### 🤖 SmartHire
@@ -163,6 +165,7 @@ A personal portfolio showcasing development projects, technical skills, and prof
 
 [View Repository](https://github.com/anand57577-lab/my_portfolio_website)
 
+
 </td>
 </tr>
 
@@ -179,6 +182,8 @@ An internship project focused on identifying potentially misleading advertisemen
 - PostgreSQL
 - Gemini LLM
 - System Prompts
+
+  [View Repository](https://github.com/anand57577-lab/codex_verrityAI.git)
 
 </td>
 <td width="50%">
